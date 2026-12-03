@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Little Knights — chess for kids, clubs and schools</title>
+    <meta name="description" content="Little Knights teaches chess to children, teens and grown-ups with playful lessons, puzzles and friendly computer opponents, and gives chess clubs and schools one safe place to run classes, homework and progress reports." />
+    <meta name="theme-color" content="#6c4cf5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16142a" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Little Knights" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Little Knights — chess for kids" />
+    <meta property="og:description" content="Playful chess lessons, puzzles and games for learners from age 5 to adult, with tools for clubs and schools." />
+    <meta property="og:image" content="./icons/icon-512.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Little Knights",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any (web browser), installable on phones and tablets",
+        "description": "Chess for kids, teens and adults: interactive lessons, puzzles and friendly computer opponents, plus classes, homework and progress reports for chess clubs and schools.",
+        "audience": { "@type": "EducationalAudience", "educationalRole": "student", "audienceType": "Chess learners aged 5 to adult, their parents, and chess coaches" },
+        "educationalLevel": "Beginner to intermediate",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "featureList": [
+          "15 interactive lessons covering every piece, check, checkmate, castling and draws",
+          "40 hand-checked puzzles across six themes",
+          "Four friendly computer opponents and pass-and-play",
+          "Clubs and schools with coaches, parents and students",
+          "Homework, progress reports and analytics",
+          "Two-factor sign-in, audit log, data export and delete"
+        ]
+      }
+    </script>
+    <script>
+      // Apply saved theme before first paint (no flash of the wrong colours).
+      (function () {
+        try {
+          var t = localStorage.getItem('lk.theme') || 'system';
+          var dark = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-spl_YuS-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DryBCy7-.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Little Knights needs JavaScript turned on to run.</noscript>
+  </body>
+</html>

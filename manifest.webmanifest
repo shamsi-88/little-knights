@@ -1,0 +1,24 @@
+{
+  "name": "Little Knights — chess for kids",
+  "short_name": "Little Knights",
+  "description": "Playful chess lessons, puzzles and games for learners from age 5 to adult, with classes, homework and progress for clubs and schools.",
+  "id": "./",
+  "start_url": "./#/app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f5fd",
+  "theme_color": "#6c4cf5",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Play a game", "url": "./#/app/play", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Puzzles", "url": "./#/app/puzzles", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Students sign in", "url": "./#/kids", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

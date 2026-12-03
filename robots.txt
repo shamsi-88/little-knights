@@ -1,0 +1,12 @@
+# Allow answer engines that send you traffic; block take-only crawlers.
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: *
+Allow: /
+Sitemap: /sitemap.xml
